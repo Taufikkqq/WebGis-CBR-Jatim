@@ -22,7 +22,7 @@ case '1':
                     break;
 case '4':
                     return [ new ol.style.Style({
-        stroke: new ol.style.Stroke({color: 'rgba(255,255,0,1.0)', lineDash: null, lineCap: 'square', lineJoin: 'bevel', width: 3.04}),
+        stroke: new ol.style.Stroke({color: 'rgba(0,140,255,1.0)', lineDash: null, lineCap: 'square', lineJoin: 'bevel', width: 3.04}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
